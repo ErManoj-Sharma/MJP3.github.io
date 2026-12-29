@@ -1,83 +1,128 @@
-<!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Spark Foundation</title>
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Bright Steps (Demo NGO)</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="css/jquery.fancybox.css">
+	<link href="css/project.css" rel="stylesheet"><link>
+	<link href="css/jquery.fancybox.css" rel="stylesheet" >
+    <script src="js/jquery-3.4.1.min.js"></script>
+	<script src="js/jquery.fancybox.js"></script>
+
 </head>
-<body class="bg-white text-gray-800 antialiased">
 
-  <p class="bg-gray-900 px-4 py-1 text-center text-xs text-white">
-    Portfolio demo. Bright Steps is a fictional NGO and no donations are collected.
-  </p>
 
-  <header class="sticky top-0 z-20 border-b bg-white/95 backdrop-blur">
-    <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-2 px-4 py-3">
-      <a href="#" class="leading-tight">
-        <span class="block text-xl font-extrabold text-orange-600 sm:text-2xl">Bright Steps</span>
-        <span class="block text-xs text-gray-500">Inspiration, Innovation, Integration</span>
-      </a>
-      <nav class="flex gap-1 text-sm font-semibold text-orange-600">
-        <a href="#about" class="rounded px-3 py-2 hover:bg-orange-600 hover:text-white">About</a>
-        <a href="#work" class="rounded px-3 py-2 hover:bg-orange-600 hover:text-white">Our Work</a>
-        <a href="#donate" class="rounded px-3 py-2 hover:bg-orange-600 hover:text-white">Donate</a>
-      </nav>
-    </div>
-  </header>
+<body >
+	<div class="header" >
+		
+        <table  cellpadding="10px" cellspacing="10px" style="width:100%">
+			<tr  >
+        		<td  align="center"><img src="images/logo_small.png" class="logo"/></td>
+               
+                <td><p class="ppp" align="left">The Spark Foundation</p>
+                           <p class="pp"> . . . Inspiration,Inovation, Integration</p>
+            </td>
+          
+               		
+            
+            
+    			<td>
+                     <ul class="nav">
+                            <!-- <li><img src="images/menu.jpg" class="menu">-->
+    						<li><a href="https://www.thesparksfoundationsingapore.org/" >home</a></li>
+            			     <li><a href="https://www.linkedin.com/company/the-sparks-foundation/">profile log</a></li>
+            	             <li><a href="https://www.thesparksfoundationsingapore.org/contact-us/">contact</a></li>
+                             <li><a href="https://www.linkedin.com/in/ermanojsharmait">About Me</a></li>
+            		        </ul>
+       		    </td>
+    			</tr>
+		</table>
+	</div>
+    
+    
+    <div  >
+    <img src="images/Capture.PNG" class="slider" style="background-color:rgba(0,0,0,0.9);" />
+    
+    <div class="slider-box">
+    
+     <h3 align="center">The <span class="pppp">Spark Foundataion</span></h3>
+     <p class="intro">With the individual donors support we have been able to reach out to some section of the society.  Still there are millions of children who are in need of and we would be grateful if you could get involved in supporting us.</p><br/>
+     <span class="btn"><li><a href="https://www.thesparksfoundationsingapore.org/">read more</a></li></span>
+     </div>
+  
+</div>
 
-  <section id="about" class="relative bg-gray-900">
-    <img src="images/Capture.PNG" alt="" class="h-[26rem] w-full object-cover opacity-70 sm:h-[34rem]">
-    <div class="absolute inset-0 flex items-end">
-      <div class="mx-auto w-full max-w-6xl px-4 pb-6 sm:pb-12">
-        <div class="max-w-md rounded-lg border-b-4 border-dashed border-orange-500 bg-black/60 p-5 text-white">
-          <h1 class="mb-2 text-2xl font-bold">Bright <span class="text-orange-400">Steps</span></h1>
-          <p class="text-sm sm:text-base">With the support of individual donors we have reached some sections of society. Millions of children are still in need, and we would be grateful if you could get involved.</p>
-          <a href="#work" class="mt-4 inline-block rounded bg-orange-600 px-4 py-2 text-sm font-semibold hover:bg-orange-700">Read More</a>
-        </div>
-      </div>
-    </div>
-  </section>
+<div class="slogen">
+<p align="center" style="padding-top:25px" > �If you can't feed a hundred people, feed just one.              ...  Mother Teresa  �</p>
+</div>
 
-  <blockquote class="mx-auto max-w-4xl px-4 py-10 text-center font-serif text-2xl italic sm:text-4xl">
-    “If you can't feed a hundred people, feed just one.”
-    <footer class="mt-3 text-base not-italic text-gray-500">Mother Teresa</footer>
-  </blockquote>
 
-  <section id="donate" class="bg-orange-50">
-    <div class="mx-auto flex max-w-6xl flex-col items-center gap-4 px-4 py-8 text-center md:flex-row md:justify-between md:text-left">
-      <p class="text-xl font-light sm:text-2xl">This year, be the reason for <span class="font-bold text-orange-600">someone's smile!</span></p>
-      <button type="button" onclick="alert('Demo only: no payment is collected.')"
-              class="rounded-lg bg-blue-500 px-8 py-3 font-semibold text-white hover:bg-blue-600">
-        Donate Now (Demo)
-      </button>
-    </div>
-  </section>
-
-  <section id="work" class="mx-auto max-w-6xl px-4 py-10">
-    <h2 class="mb-6 text-center text-2xl font-bold sm:text-3xl">Statistics and Recent Work</h2>
-    <div id="gallery" class="grid grid-cols-2 gap-3 md:grid-cols-4"></div>
-  </section>
-
-  <footer class="border-t border-dashed py-6 text-center text-sm">
-    <p class="mb-2 text-gray-500">Designed and built by Manoj Sharma</p>
-    <div class="flex justify-center gap-5 font-semibold text-orange-600">
-      <a href="https://www.instagram.com/er.man0j_sharma/" class="hover:underline">Instagram</a>
-      <a href="https://www.linkedin.com/in/ermanojsharmait" class="hover:underline">LinkedIn</a>
-      <a href="https://www.facebook.com/profile.php?id=100012682627672" class="hover:underline">Facebook</a>
-    </div>
-  </footer>
-
-  <script src="js/jquery-3.4.1.min.js"></script>
-  <script src="js/jquery.fancybox.js"></script>
+<div class="midline" style="background-color:#FFF1DD">
+	<table border="0" bgcolor="#FFF1DD" bordercolor="#FF0000" cellpadding="0px" cellspacing="0px" width="100%">
+    <tr> 
+        
+            <td width="75%">
+    			<p class="smile"> This Year Be The Reason Of <span class="pppp"> SOMEONE SMILE !!!!!</span>  </p>
+     		</td>
+    	<td 
+      <div class="razorpay-embed-btn" data-url="https://pages.razorpay.com/pl_H9MxpbqeClKNmL/view" data-text="Donate Now " data-color="#528FF0" data-size="large">
   <script>
-    const images = ['2.PNG', '3.PNG', '4.PNG', '1.PNG', '5.jpg', '6.jpg', '7.jpg', '8.jpg'];
-    document.getElementById('gallery').innerHTML = images.map((file, i) => `
-      <a data-fancybox="gallery" href="images/${file}" class="overflow-hidden rounded-tl-3xl rounded-br-3xl shadow">
-        <img src="images/${file}" alt="Recent work ${i + 1}" loading="lazy"
-             class="h-32 w-full object-cover transition duration-300 hover:scale-105 sm:h-44">
-      </a>`).join('');
+    (function(){
+      var d=document; var x=!d.getElementById('razorpay-embed-btn-js')
+      if(x){ var s=d.createElement('script'); s.defer=!0;s.id='razorpay-embed-btn-js';
+      s.src='https://cdn.razorpay.com/static/embed_btn/bundle.js';d.body.appendChild(s);} else{var rzp=window['__rzp__'];
+      rzp && rzp.init && rzp.init()}})();
   </script>
+</div>
+    
+        
+        
+        
+         </td>
+		</tr>
+        
+	</table>
+</div>
+
+
+
+
+<div class="photos" >
+	<table border="0" bordercolor="#FF0000" cellspacing="1px" cellpadding="1px" width="100%">
+		<tr>
+			<td colspan="4">
+            	<h1>Some Statics And Our Recent Works </h1>
+			</td>
+		</tr>
+
+   <tr>
+			<td ><a data-fancybox="gallary" href="images/2.PNG"><img src="images/2.PNG" class="picc"/></a></td>
+			<td ><a data-fancybox="gallary" href="images/3.PNG"><img src="images/3.PNG" class="pic"/></a></td> 
+			<td ><a data-fancybox="gallary" href="images/4.PNG"><img src="images/4.PNG" class="picc"/></a></td> 
+			<td ><a data-fancybox="gallary" href="images/1.PNG"><img src="images/1.PNG" class="pic"/></a></td>  
+		</tr>
+        <tr >
+			<td ><a data-fancybox="gallary" href="images/5.jpg"><img src="images/5.jpg" class="pic"/></a></td>  
+			<td ><a data-fancybox="gallary" href="images/6.jpg"><img src="images/6.jpg" class="picc"/></a></td> 
+			<td ><a data-fancybox="gallary" href="images/7.jpg"><img src="images/7.jpg" class="pic"/></a></td> 
+			<td ><a data-fancybox="gallary" href="images/8.jpg"><img src="images/8.jpg" class="picc"/></a></td> 
+		</tr>
+		
+     
+	</table>
+</div>
+
+
+<br><hr  class="hline"/><br>
+
+<div  class="social" align="center">
+<a href="https://www.instagram.com/er.man0j_sharma/"><img src="images/insta.jpg" class="sicon"></a>
+<a href="https://www.linkedin.com/in/ermanojsharmait"><img src="images/ln.jpg"  class="sicon"></a>
+<a href="https://www.facebook.com/profile.php?id=100012682627672"><img src="images/fb.jpg"  class="sicon"></a>
+
+
+
+
+</div>
+
+
 </body>
-</html>
+</html>  
